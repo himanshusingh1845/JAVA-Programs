@@ -13,6 +13,12 @@ If the final value is 1, return true; otherwise, return false.
 
 
 
+
+
+
+
+
+
 class Solution {
     public boolean isPowerOfTwo(int n) {
         if (n <= 0) {
