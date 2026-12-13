@@ -12,6 +12,7 @@ public class Demo {
 
 		
 Demo d = new Demo();
+		
 d.Id=1;
 		
 d.Name="Rahul";
