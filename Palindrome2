@@ -5,6 +5,8 @@ public boolean isPalindrome(int x) {
 
             return false;
         }
+
+
         int original = x;
 
         int reversed = 0;
@@ -13,6 +15,7 @@ public boolean isPalindrome(int x) {
         while (x > 0) {
 
      int digit = x % 10;
+
 
             reversed = reversed * 10 + digit;
 
