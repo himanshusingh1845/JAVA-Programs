@@ -22,5 +22,6 @@ int result = 0;
 
 
 // Problem Statement
+
 Given a string columnTitle representing an Excel column title, return its corresponding column number.//
     
