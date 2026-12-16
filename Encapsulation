@@ -21,7 +21,6 @@ class Student {
         marks = m;
     }
 }
-
 public class Main {
 
     public static void main(String[] args) {
