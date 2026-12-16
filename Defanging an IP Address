@@ -18,20 +18,5 @@ class Solution {
             }
         }
 
-
-
-
         return result;
     }
-
-
-
-
-
-
-
-
-
-
-
-
