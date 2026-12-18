@@ -7,9 +7,6 @@ Approach: Repeated Digit Sum
 Run a loop while num >= 10, because we need to continue until only one digit remains.
 
 Initialize sum = 0.
-
-
-
 Extract each digit using num % 10 and add it to sum.
 
 
@@ -37,3 +34,9 @@ class Solution {
         return num;
     }
 }
+
+
+
+
+
+
